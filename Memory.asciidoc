@@ -1,0 +1,9 @@
+- Single address space
+- Use a buddy allocator to manage physical memory
+- Pages are mapped in and out as needed
+- Stacks should have guard pages, as Rust is not memory safe otherwise
+- Inspiration: https://en.wikipedia.org/wiki/C_dynamic_memory_allocation#OpenBSD.27s_malloc[OpenBSD malloc]
+
+= Questions
+
+- Should all large allocations have guard pages?
