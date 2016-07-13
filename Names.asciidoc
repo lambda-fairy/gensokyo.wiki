@@ -1,0 +1,17 @@
+[options="header"]
+|==========
+| Component | Name
+| The system itself | Gensokyo
+| Init | Hakurei
+| Display server | Sunny
+| Sound server | Luna
+| Input subsystem | Star
+| Scheduler | Sakuya
+| Memory allocator | ?
+| Disk I/O | Patchouli
+| Clock | Kaguya
+| Terminal | Tewi
+| Window manager | ?
+| Camera | Hatate
+| Rhythm game | Raiko
+| Digital audio workstation | Benben
