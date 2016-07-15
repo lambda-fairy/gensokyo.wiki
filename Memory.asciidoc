@@ -4,7 +4,7 @@
 * Use a bitmap to track physical memory
 * MVP: round all allocations up to page boundaries; map them in as needed
 * MVP: use a bump allocator for virtual address space
-** At 1 MiB per second, this can last about two weeks
+** At 1 MiB per second, this can last about two weeks on x64
 * Stacks should have guard pages, as Rust is not memory safe otherwise
 * Inspiration: https://en.wikipedia.org/wiki/C_dynamic_memory_allocation#OpenBSD.27s_malloc[OpenBSD malloc]
 
