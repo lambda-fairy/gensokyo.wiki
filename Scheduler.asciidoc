@@ -1,3 +1,6 @@
-= Questions
-
-- Cooperative or preemptive?
+* Cooperative or preemptive?
+** Preemptive. Rust has no mechanism for bounding execution time, so we must guard against it in the OS
+* What scheduling algorithm should we use?
+** We need something simple that allows for real-time code
+** MVP: round-robin (crappy but works)
+** Should switch to a deadline scheduler afterward
