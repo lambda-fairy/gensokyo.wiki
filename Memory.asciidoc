@@ -1,4 +1,6 @@
 * Single address space
+* Reserve the upper half for allocator/paging structures and video frame buffer
+** We need the former for bootstrapping, and the latter for displaying fatal errors
 * Use a bitmap to track physical memory
 * MVP: round all allocations up to page boundaries; map them in as needed
 * MVP: use a bump allocator for virtual address space
@@ -9,4 +11,4 @@
 = Questions
 
 * Should all large allocations have guard pages?
-** Probably
+** Probably... but we should implement better virtual address space management first
