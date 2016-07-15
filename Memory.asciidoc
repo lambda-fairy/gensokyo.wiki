@@ -12,3 +12,5 @@
 
 * Should all large allocations have guard pages?
 ** Probably... but we should implement better virtual address space management first
+* Should we implement https://en.wikipedia.org/wiki/Address_space_layout_randomization[ASLR]?
+** No. ASLR defends against malicious code, but Gensokyo assumes that all user code is trusted.
