@@ -2,6 +2,8 @@
 
 - A E S T H E T I C
 
+- Font: Perpetua or Times New Roman, 24px, no anti-aliasing
+
 image:http://www.guidebookgallery.org/pics/gui/desktop/full/macos90.png[]
 
 image:https://66.media.tumblr.com/bb470b2185ba4ff4134ae41ebd7f9e15/tumblr_oa8rqqD3NG1v5i3nmo1_540.gif[]
