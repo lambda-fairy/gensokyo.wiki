@@ -4,9 +4,7 @@
 
 - Font: Perpetua or Times New Roman, 24px, no anti-aliasing
 
-- http://www.fontspace.com/total-fontgeek-dtf-ltd/shylock-nbp[Shylock]
-
-- http://total-fontgeek.1001fonts.com/[Total Fontgeek]
+- http://www.1001fonts.com/prospero-font.html[NBP], http://www.fontspace.com/total-fontgeek-dtf-ltd/shylock-nbp[Shylock], http://www.1001fonts.com/prospero-font.html[Prospero] (by http://total-fontgeek.1001fonts.com/[Total Fontgeek])
 
 image:http://www.guidebookgallery.org/pics/gui/desktop/full/macos90.png[]
 
